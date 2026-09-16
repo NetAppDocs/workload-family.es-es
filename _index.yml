@@ -60,3 +60,9 @@ product-family:
       Cloud on AWS e implementa sistemas de archivos personalizados FSx para ONTAP
       como almacenes de datos externos.
     tags: all,workload
+  - title: Seguridad de la información
+    url: "../workload-infosec/index.html"
+    summary: Descubre las funciones de seguridad de Workload Factory y cómo evaluar
+      e incorporar la plataforma para cumplir con los requisitos de seguridad de la
+      empresa.
+    tags: all,workload
